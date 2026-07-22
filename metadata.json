@@ -1,0 +1,6 @@
+{
+  "name": "Academia OS",
+  "description": "Enterprise Academic Intelligence Portal with separate Student and Staff logins, real-time risk zone monitoring, Gemini AI automated early intervention advisories, attendance & marks tracking, and interactive student feedback channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

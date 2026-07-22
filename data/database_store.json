@@ -1,0 +1,5951 @@
+{
+  "studentsStore": [
+    {
+      "id": "s1",
+      "name": "Rajesh Kumar",
+      "email": "rajesh.kumar@university.edu",
+      "phone": "+91 987001 101",
+      "age": 21,
+      "gender": "Male",
+      "department": "MECHANICAL",
+      "courseId": "c_mech",
+      "enrolledDate": "2025-09-01",
+      "address": "101 University Tech Enclave, Campus Block MECHANICAL",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Rajesh",
+      "guardianPhone": "+91 912001 201",
+      "status": "Active"
+    },
+    {
+      "id": "s2",
+      "name": "Vikram Singh",
+      "email": "vikram.singh@university.edu",
+      "phone": "+91 987002 102",
+      "age": 22,
+      "gender": "Male",
+      "department": "MECHANICAL",
+      "courseId": "c_mech",
+      "enrolledDate": "2025-09-01",
+      "address": "102 University Tech Enclave, Campus Block MECHANICAL",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Vikram",
+      "guardianPhone": "+91 912002 202",
+      "status": "Active"
+    },
+    {
+      "id": "s3",
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@university.edu",
+      "phone": "+91 987003 103",
+      "age": 20,
+      "gender": "Male",
+      "department": "MECHANICAL",
+      "courseId": "c_mech",
+      "enrolledDate": "2025-09-01",
+      "address": "103 University Tech Enclave, Campus Block MECHANICAL",
+      "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Rahul",
+      "guardianPhone": "+91 912003 203",
+      "status": "Active"
+    },
+    {
+      "id": "s4",
+      "name": "Arjun Reddy",
+      "email": "arjun.reddy@university.edu",
+      "phone": "+91 987004 104",
+      "age": 21,
+      "gender": "Male",
+      "department": "MECHANICAL",
+      "courseId": "c_mech",
+      "enrolledDate": "2025-09-01",
+      "address": "104 University Tech Enclave, Campus Block MECHANICAL",
+      "avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Arjun",
+      "guardianPhone": "+91 912004 204",
+      "status": "Active"
+    },
+    {
+      "id": "s5",
+      "name": "Sneha Verma",
+      "email": "sneha.verma@university.edu",
+      "phone": "+91 987005 105",
+      "age": 20,
+      "gender": "Female",
+      "department": "MECHANICAL",
+      "courseId": "c_mech",
+      "enrolledDate": "2025-09-01",
+      "address": "105 University Tech Enclave, Campus Block MECHANICAL",
+      "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Sneha",
+      "guardianPhone": "+91 912005 205",
+      "status": "Active"
+    },
+    {
+      "id": "s6",
+      "name": "Karthik Raja",
+      "email": "karthik.raja@university.edu",
+      "phone": "+91 987006 106",
+      "age": 23,
+      "gender": "Male",
+      "department": "MECHANICAL",
+      "courseId": "c_mech",
+      "enrolledDate": "2025-09-01",
+      "address": "106 University Tech Enclave, Campus Block MECHANICAL",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Karthik",
+      "guardianPhone": "+91 912006 206",
+      "status": "On Leave"
+    },
+    {
+      "id": "s7",
+      "name": "Priya Nair",
+      "email": "priya.nair@university.edu",
+      "phone": "+91 987007 107",
+      "age": 21,
+      "gender": "Female",
+      "department": "MECHANICAL",
+      "courseId": "c_mech",
+      "enrolledDate": "2025-09-01",
+      "address": "107 University Tech Enclave, Campus Block MECHANICAL",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Priya",
+      "guardianPhone": "+91 912007 207",
+      "status": "Active"
+    },
+    {
+      "id": "s8",
+      "name": "Aditya Roy",
+      "email": "aditya.roy@university.edu",
+      "phone": "+91 987008 108",
+      "age": 22,
+      "gender": "Male",
+      "department": "EEE",
+      "courseId": "c_eee",
+      "enrolledDate": "2025-09-01",
+      "address": "108 University Tech Enclave, Campus Block EEE",
+      "avatarUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Aditya",
+      "guardianPhone": "+91 912008 208",
+      "status": "Active"
+    },
+    {
+      "id": "s9",
+      "name": "Ananya Sen",
+      "email": "ananya.sen@university.edu",
+      "phone": "+91 987009 109",
+      "age": 20,
+      "gender": "Female",
+      "department": "EEE",
+      "courseId": "c_eee",
+      "enrolledDate": "2025-09-01",
+      "address": "109 University Tech Enclave, Campus Block EEE",
+      "avatarUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Ananya",
+      "guardianPhone": "+91 912009 209",
+      "status": "Active"
+    },
+    {
+      "id": "s10",
+      "name": "Rohan Gupta",
+      "email": "rohan.gupta@university.edu",
+      "phone": "+91 987010 110",
+      "age": 21,
+      "gender": "Male",
+      "department": "EEE",
+      "courseId": "c_eee",
+      "enrolledDate": "2025-09-01",
+      "address": "110 University Tech Enclave, Campus Block EEE",
+      "avatarUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Rohan",
+      "guardianPhone": "+91 912010 210",
+      "status": "Active"
+    },
+    {
+      "id": "s11",
+      "name": "Suresh Prabhu",
+      "email": "suresh.prabhu@university.edu",
+      "phone": "+91 987011 111",
+      "age": 22,
+      "gender": "Male",
+      "department": "EEE",
+      "courseId": "c_eee",
+      "enrolledDate": "2025-09-01",
+      "address": "111 University Tech Enclave, Campus Block EEE",
+      "avatarUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Suresh",
+      "guardianPhone": "+91 912011 211",
+      "status": "Active"
+    },
+    {
+      "id": "s12",
+      "name": "Divya Joshi",
+      "email": "divya.joshi@university.edu",
+      "phone": "+91 987012 112",
+      "age": 20,
+      "gender": "Female",
+      "department": "EEE",
+      "courseId": "c_eee",
+      "enrolledDate": "2025-09-01",
+      "address": "112 University Tech Enclave, Campus Block EEE",
+      "avatarUrl": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Divya",
+      "guardianPhone": "+91 912012 212",
+      "status": "Active"
+    },
+    {
+      "id": "s13",
+      "name": "Varun Teja",
+      "email": "varun.teja@university.edu",
+      "phone": "+91 987013 113",
+      "age": 21,
+      "gender": "Male",
+      "department": "EEE",
+      "courseId": "c_eee",
+      "enrolledDate": "2025-09-01",
+      "address": "113 University Tech Enclave, Campus Block EEE",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Varun",
+      "guardianPhone": "+91 912013 213",
+      "status": "Active"
+    },
+    {
+      "id": "s14",
+      "name": "Kavya Madhavan",
+      "email": "kavya.madhavan@university.edu",
+      "phone": "+91 987014 114",
+      "age": 22,
+      "gender": "Female",
+      "department": "EEE",
+      "courseId": "c_eee",
+      "enrolledDate": "2025-09-01",
+      "address": "114 University Tech Enclave, Campus Block EEE",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Kavya",
+      "guardianPhone": "+91 912014 214",
+      "status": "On Leave"
+    },
+    {
+      "id": "s15",
+      "name": "Daniel Craig",
+      "email": "daniel.craig@university.edu",
+      "phone": "+91 987015 115",
+      "age": 23,
+      "gender": "Male",
+      "department": "ECE",
+      "courseId": "c_ece",
+      "enrolledDate": "2025-09-01",
+      "address": "115 University Tech Enclave, Campus Block ECE",
+      "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Daniel",
+      "guardianPhone": "+91 912015 215",
+      "status": "Active"
+    },
+    {
+      "id": "s16",
+      "name": "Sameer Khan",
+      "email": "sameer.khan@university.edu",
+      "phone": "+91 987016 116",
+      "age": 21,
+      "gender": "Male",
+      "department": "ECE",
+      "courseId": "c_ece",
+      "enrolledDate": "2025-09-01",
+      "address": "116 University Tech Enclave, Campus Block ECE",
+      "avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Sameer",
+      "guardianPhone": "+91 912016 216",
+      "status": "Active"
+    },
+    {
+      "id": "s17",
+      "name": "Pooja Hegde",
+      "email": "pooja.hegde@university.edu",
+      "phone": "+91 987017 117",
+      "age": 20,
+      "gender": "Female",
+      "department": "ECE",
+      "courseId": "c_ece",
+      "enrolledDate": "2025-09-01",
+      "address": "117 University Tech Enclave, Campus Block ECE",
+      "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Pooja",
+      "guardianPhone": "+91 912017 217",
+      "status": "Active"
+    },
+    {
+      "id": "s18",
+      "name": "Siddharth Malhotra",
+      "email": "siddharth.malhotra@university.edu",
+      "phone": "+91 987018 118",
+      "age": 22,
+      "gender": "Male",
+      "department": "ECE",
+      "courseId": "c_ece",
+      "enrolledDate": "2025-09-01",
+      "address": "118 University Tech Enclave, Campus Block ECE",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Siddharth",
+      "guardianPhone": "+91 912018 218",
+      "status": "Active"
+    },
+    {
+      "id": "s19",
+      "name": "Meera Krishnan",
+      "email": "meera.krishnan@university.edu",
+      "phone": "+91 987019 119",
+      "age": 21,
+      "gender": "Female",
+      "department": "ECE",
+      "courseId": "c_ece",
+      "enrolledDate": "2025-09-01",
+      "address": "119 University Tech Enclave, Campus Block ECE",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Meera",
+      "guardianPhone": "+91 912019 219",
+      "status": "Active"
+    },
+    {
+      "id": "s20",
+      "name": "Abhinav Bindra",
+      "email": "abhinav.bindra@university.edu",
+      "phone": "+91 987020 120",
+      "age": 22,
+      "gender": "Male",
+      "department": "ECE",
+      "courseId": "c_ece",
+      "enrolledDate": "2025-09-01",
+      "address": "120 University Tech Enclave, Campus Block ECE",
+      "avatarUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Abhinav",
+      "guardianPhone": "+91 912020 220",
+      "status": "Active"
+    },
+    {
+      "id": "s21",
+      "name": "Neha Kakkar",
+      "email": "neha.kakkar@university.edu",
+      "phone": "+91 987021 121",
+      "age": 20,
+      "gender": "Female",
+      "department": "ECE",
+      "courseId": "c_ece",
+      "enrolledDate": "2025-09-01",
+      "address": "121 University Tech Enclave, Campus Block ECE",
+      "avatarUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Neha",
+      "guardianPhone": "+91 912021 221",
+      "status": "Active"
+    },
+    {
+      "id": "s22",
+      "name": "Ramesh Babu",
+      "email": "ramesh.babu@university.edu",
+      "phone": "+91 987022 122",
+      "age": 22,
+      "gender": "Male",
+      "department": "CIVIL",
+      "courseId": "c_civil",
+      "enrolledDate": "2025-09-01",
+      "address": "122 University Tech Enclave, Campus Block CIVIL",
+      "avatarUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Ramesh",
+      "guardianPhone": "+91 912022 222",
+      "status": "Active"
+    },
+    {
+      "id": "s23",
+      "name": "Tanvi Saxena",
+      "email": "tanvi.saxena@university.edu",
+      "phone": "+91 987023 123",
+      "age": 21,
+      "gender": "Female",
+      "department": "CIVIL",
+      "courseId": "c_civil",
+      "enrolledDate": "2025-09-01",
+      "address": "123 University Tech Enclave, Campus Block CIVIL",
+      "avatarUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Tanvi",
+      "guardianPhone": "+91 912023 223",
+      "status": "Active"
+    },
+    {
+      "id": "s24",
+      "name": "Harish Chandra",
+      "email": "harish.chandra@university.edu",
+      "phone": "+91 987024 124",
+      "age": 23,
+      "gender": "Male",
+      "department": "CIVIL",
+      "courseId": "c_civil",
+      "enrolledDate": "2025-09-01",
+      "address": "124 University Tech Enclave, Campus Block CIVIL",
+      "avatarUrl": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Harish",
+      "guardianPhone": "+91 912024 224",
+      "status": "Active"
+    },
+    {
+      "id": "s25",
+      "name": "Swati Deshmukh",
+      "email": "swati.deshmukh@university.edu",
+      "phone": "+91 987025 125",
+      "age": 20,
+      "gender": "Female",
+      "department": "CIVIL",
+      "courseId": "c_civil",
+      "enrolledDate": "2025-09-01",
+      "address": "125 University Tech Enclave, Campus Block CIVIL",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Swati",
+      "guardianPhone": "+91 912025 225",
+      "status": "Active"
+    },
+    {
+      "id": "s26",
+      "name": "Manoj Tiwari",
+      "email": "manoj.tiwari@university.edu",
+      "phone": "+91 987026 126",
+      "age": 22,
+      "gender": "Male",
+      "department": "CIVIL",
+      "courseId": "c_civil",
+      "enrolledDate": "2025-09-01",
+      "address": "126 University Tech Enclave, Campus Block CIVIL",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Manoj",
+      "guardianPhone": "+91 912026 226",
+      "status": "Active"
+    },
+    {
+      "id": "s27",
+      "name": "Aarti Rao",
+      "email": "aarti.rao@university.edu",
+      "phone": "+91 987027 127",
+      "age": 21,
+      "gender": "Female",
+      "department": "CIVIL",
+      "courseId": "c_civil",
+      "enrolledDate": "2025-09-01",
+      "address": "127 University Tech Enclave, Campus Block CIVIL",
+      "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Aarti",
+      "guardianPhone": "+91 912027 227",
+      "status": "Active"
+    },
+    {
+      "id": "s28",
+      "name": "Chetan Bhagat",
+      "email": "chetan.bhagat@university.edu",
+      "phone": "+91 987028 128",
+      "age": 22,
+      "gender": "Male",
+      "department": "CIVIL",
+      "courseId": "c_civil",
+      "enrolledDate": "2025-09-01",
+      "address": "128 University Tech Enclave, Campus Block CIVIL",
+      "avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Chetan",
+      "guardianPhone": "+91 912028 228",
+      "status": "Active"
+    },
+    {
+      "id": "s29",
+      "name": "Alice Vance",
+      "email": "alice.vance@university.edu",
+      "phone": "+91 987029 129",
+      "age": 20,
+      "gender": "Female",
+      "department": "CSE",
+      "courseId": "c_cse",
+      "enrolledDate": "2025-09-01",
+      "address": "129 University Tech Enclave, Campus Block CSE",
+      "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Alice",
+      "guardianPhone": "+91 912029 229",
+      "status": "Active"
+    },
+    {
+      "id": "s30",
+      "name": "Benjamin Sisko",
+      "email": "benjamin.sisko@university.edu",
+      "phone": "+91 987030 130",
+      "age": 22,
+      "gender": "Male",
+      "department": "CSE",
+      "courseId": "c_cse",
+      "enrolledDate": "2025-09-01",
+      "address": "130 University Tech Enclave, Campus Block CSE",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Benjamin",
+      "guardianPhone": "+91 912030 230",
+      "status": "Active"
+    },
+    {
+      "id": "s31",
+      "name": "Aarav Patel",
+      "email": "aarav.patel@university.edu",
+      "phone": "+91 987031 131",
+      "age": 21,
+      "gender": "Male",
+      "department": "CSE",
+      "courseId": "c_cse",
+      "enrolledDate": "2025-09-01",
+      "address": "131 University Tech Enclave, Campus Block CSE",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Aarav",
+      "guardianPhone": "+91 912031 231",
+      "status": "Active"
+    },
+    {
+      "id": "s32",
+      "name": "Ishaan Sharma",
+      "email": "ishaan.sharma@university.edu",
+      "phone": "+91 987032 132",
+      "age": 20,
+      "gender": "Male",
+      "department": "CSE",
+      "courseId": "c_cse",
+      "enrolledDate": "2025-09-01",
+      "address": "132 University Tech Enclave, Campus Block CSE",
+      "avatarUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Ishaan",
+      "guardianPhone": "+91 912032 232",
+      "status": "Active"
+    },
+    {
+      "id": "s33",
+      "name": "Riya Kapoor",
+      "email": "riya.kapoor@university.edu",
+      "phone": "+91 987033 133",
+      "age": 21,
+      "gender": "Female",
+      "department": "CSE",
+      "courseId": "c_cse",
+      "enrolledDate": "2025-09-01",
+      "address": "133 University Tech Enclave, Campus Block CSE",
+      "avatarUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Riya",
+      "guardianPhone": "+91 912033 233",
+      "status": "Active"
+    },
+    {
+      "id": "s34",
+      "name": "Aakash Verma",
+      "email": "aakash.verma@university.edu",
+      "phone": "+91 987034 134",
+      "age": 22,
+      "gender": "Male",
+      "department": "CSE",
+      "courseId": "c_cse",
+      "enrolledDate": "2025-09-01",
+      "address": "134 University Tech Enclave, Campus Block CSE",
+      "avatarUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Aakash",
+      "guardianPhone": "+91 912034 234",
+      "status": "Active"
+    },
+    {
+      "id": "s35",
+      "name": "Simran Gill",
+      "email": "simran.gill@university.edu",
+      "phone": "+91 987035 135",
+      "age": 20,
+      "gender": "Female",
+      "department": "CSE",
+      "courseId": "c_cse",
+      "enrolledDate": "2025-09-01",
+      "address": "135 University Tech Enclave, Campus Block CSE",
+      "avatarUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Simran",
+      "guardianPhone": "+91 912035 235",
+      "status": "Active"
+    },
+    {
+      "id": "s36",
+      "name": "Kevin Mitnick",
+      "email": "kevin.mitnick@university.edu",
+      "phone": "+91 987036 136",
+      "age": 22,
+      "gender": "Male",
+      "department": "CSC",
+      "courseId": "c_csc",
+      "enrolledDate": "2025-09-01",
+      "address": "136 University Tech Enclave, Campus Block CSC",
+      "avatarUrl": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Kevin",
+      "guardianPhone": "+91 912036 236",
+      "status": "Active"
+    },
+    {
+      "id": "s37",
+      "name": "Edward Snowden",
+      "email": "edward.snowden@university.edu",
+      "phone": "+91 987037 137",
+      "age": 23,
+      "gender": "Male",
+      "department": "CSC",
+      "courseId": "c_csc",
+      "enrolledDate": "2025-09-01",
+      "address": "137 University Tech Enclave, Campus Block CSC",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Edward",
+      "guardianPhone": "+91 912037 237",
+      "status": "Active"
+    },
+    {
+      "id": "s38",
+      "name": "Preeti Menon",
+      "email": "preeti.menon@university.edu",
+      "phone": "+91 987038 138",
+      "age": 21,
+      "gender": "Female",
+      "department": "CSC",
+      "courseId": "c_csc",
+      "enrolledDate": "2025-09-01",
+      "address": "138 University Tech Enclave, Campus Block CSC",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Preeti",
+      "guardianPhone": "+91 912038 238",
+      "status": "Active"
+    },
+    {
+      "id": "s39",
+      "name": "Tarun Chawla",
+      "email": "tarun.chawla@university.edu",
+      "phone": "+91 987039 139",
+      "age": 20,
+      "gender": "Male",
+      "department": "CSC",
+      "courseId": "c_csc",
+      "enrolledDate": "2025-09-01",
+      "address": "139 University Tech Enclave, Campus Block CSC",
+      "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Tarun",
+      "guardianPhone": "+91 912039 239",
+      "status": "Active"
+    },
+    {
+      "id": "s40",
+      "name": "Shruti Hassan",
+      "email": "shruti.hassan@university.edu",
+      "phone": "+91 987040 140",
+      "age": 22,
+      "gender": "Female",
+      "department": "CSC",
+      "courseId": "c_csc",
+      "enrolledDate": "2025-09-01",
+      "address": "140 University Tech Enclave, Campus Block CSC",
+      "avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Shruti",
+      "guardianPhone": "+91 912040 240",
+      "status": "Active"
+    },
+    {
+      "id": "s41",
+      "name": "Vishal Bharadwaj",
+      "email": "vishal.bharadwaj@university.edu",
+      "phone": "+91 987041 141",
+      "age": 21,
+      "gender": "Male",
+      "department": "CSC",
+      "courseId": "c_csc",
+      "enrolledDate": "2025-09-01",
+      "address": "141 University Tech Enclave, Campus Block CSC",
+      "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Vishal",
+      "guardianPhone": "+91 912041 241",
+      "status": "Active"
+    },
+    {
+      "id": "s42",
+      "name": "Deepak Hooda",
+      "email": "deepak.hooda@university.edu",
+      "phone": "+91 987042 142",
+      "age": 22,
+      "gender": "Male",
+      "department": "CSC",
+      "courseId": "c_csc",
+      "enrolledDate": "2025-09-01",
+      "address": "142 University Tech Enclave, Campus Block CSC",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Deepak",
+      "guardianPhone": "+91 912042 242",
+      "status": "Active"
+    },
+    {
+      "id": "s43",
+      "name": "Nate Silver",
+      "email": "nate.silver@university.edu",
+      "phone": "+91 987043 143",
+      "age": 23,
+      "gender": "Male",
+      "department": "CSD",
+      "courseId": "c_csd",
+      "enrolledDate": "2025-09-01",
+      "address": "143 University Tech Enclave, Campus Block CSD",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Nate",
+      "guardianPhone": "+91 912043 243",
+      "status": "Active"
+    },
+    {
+      "id": "s44",
+      "name": "Anushka Sharma",
+      "email": "anushka.sharma@university.edu",
+      "phone": "+91 987044 144",
+      "age": 21,
+      "gender": "Female",
+      "department": "CSD",
+      "courseId": "c_csd",
+      "enrolledDate": "2025-09-01",
+      "address": "144 University Tech Enclave, Campus Block CSD",
+      "avatarUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Anushka",
+      "guardianPhone": "+91 912044 244",
+      "status": "Active"
+    },
+    {
+      "id": "s45",
+      "name": "Pranav Mistry",
+      "email": "pranav.mistry@university.edu",
+      "phone": "+91 987045 145",
+      "age": 22,
+      "gender": "Male",
+      "department": "CSD",
+      "courseId": "c_csd",
+      "enrolledDate": "2025-09-01",
+      "address": "145 University Tech Enclave, Campus Block CSD",
+      "avatarUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Pranav",
+      "guardianPhone": "+91 912045 245",
+      "status": "Active"
+    },
+    {
+      "id": "s46",
+      "name": "Shreya Ghoshal",
+      "email": "shreya.ghoshal@university.edu",
+      "phone": "+91 987046 146",
+      "age": 20,
+      "gender": "Female",
+      "department": "CSD",
+      "courseId": "c_csd",
+      "enrolledDate": "2025-09-01",
+      "address": "146 University Tech Enclave, Campus Block CSD",
+      "avatarUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Shreya",
+      "guardianPhone": "+91 912046 246",
+      "status": "Active"
+    },
+    {
+      "id": "s47",
+      "name": "Rohit Sharma",
+      "email": "rohit.sharma@university.edu",
+      "phone": "+91 987047 147",
+      "age": 22,
+      "gender": "Male",
+      "department": "CSD",
+      "courseId": "c_csd",
+      "enrolledDate": "2025-09-01",
+      "address": "147 University Tech Enclave, Campus Block CSD",
+      "avatarUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Rohit",
+      "guardianPhone": "+91 912047 247",
+      "status": "Active"
+    },
+    {
+      "id": "s48",
+      "name": "Malini Roy",
+      "email": "malini.roy@university.edu",
+      "phone": "+91 987048 148",
+      "age": 21,
+      "gender": "Female",
+      "department": "CSD",
+      "courseId": "c_csd",
+      "enrolledDate": "2025-09-01",
+      "address": "148 University Tech Enclave, Campus Block CSD",
+      "avatarUrl": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Malini",
+      "guardianPhone": "+91 912048 248",
+      "status": "Active"
+    },
+    {
+      "id": "s49",
+      "name": "Nithin Kamath",
+      "email": "nithin.kamath@university.edu",
+      "phone": "+91 987049 149",
+      "age": 23,
+      "gender": "Male",
+      "department": "CSD",
+      "courseId": "c_csd",
+      "enrolledDate": "2025-09-01",
+      "address": "149 University Tech Enclave, Campus Block CSD",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Nithin",
+      "guardianPhone": "+91 912049 249",
+      "status": "Active"
+    },
+    {
+      "id": "s50",
+      "name": "Chloe Zhao",
+      "email": "chloe.zhao@university.edu",
+      "phone": "+91 987050 150",
+      "age": 21,
+      "gender": "Female",
+      "department": "CAI",
+      "courseId": "c_cai",
+      "enrolledDate": "2025-09-01",
+      "address": "150 University Tech Enclave, Campus Block CAI",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Chloe",
+      "guardianPhone": "+91 912050 250",
+      "status": "Active"
+    },
+    {
+      "id": "s51",
+      "name": "Yann LeCun",
+      "email": "yann.lecun@university.edu",
+      "phone": "+91 987051 151",
+      "age": 23,
+      "gender": "Male",
+      "department": "CAI",
+      "courseId": "c_cai",
+      "enrolledDate": "2025-09-01",
+      "address": "151 University Tech Enclave, Campus Block CAI",
+      "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Yann",
+      "guardianPhone": "+91 912051 251",
+      "status": "Active"
+    },
+    {
+      "id": "s52",
+      "name": "Maya Lin",
+      "email": "maya.lin@university.edu",
+      "phone": "+91 987052 152",
+      "age": 20,
+      "gender": "Female",
+      "department": "CAI",
+      "courseId": "c_cai",
+      "enrolledDate": "2025-09-01",
+      "address": "152 University Tech Enclave, Campus Block CAI",
+      "avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Maya",
+      "guardianPhone": "+91 912052 252",
+      "status": "Active"
+    },
+    {
+      "id": "s53",
+      "name": "Sanjay Dutt",
+      "email": "sanjay.dutt@university.edu",
+      "phone": "+91 987053 153",
+      "age": 22,
+      "gender": "Male",
+      "department": "CAI",
+      "courseId": "c_cai",
+      "enrolledDate": "2025-09-01",
+      "address": "153 University Tech Enclave, Campus Block CAI",
+      "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Sanjay",
+      "guardianPhone": "+91 912053 253",
+      "status": "Active"
+    },
+    {
+      "id": "s54",
+      "name": "Trisha Krishnan",
+      "email": "trisha.krishnan@university.edu",
+      "phone": "+91 987054 154",
+      "age": 21,
+      "gender": "Female",
+      "department": "CAI",
+      "courseId": "c_cai",
+      "enrolledDate": "2025-09-01",
+      "address": "154 University Tech Enclave, Campus Block CAI",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Trisha",
+      "guardianPhone": "+91 912054 254",
+      "status": "Active"
+    },
+    {
+      "id": "s55",
+      "name": "Gautam Adani",
+      "email": "gautam.adani@university.edu",
+      "phone": "+91 987055 155",
+      "age": 23,
+      "gender": "Male",
+      "department": "CAI",
+      "courseId": "c_cai",
+      "enrolledDate": "2025-09-01",
+      "address": "155 University Tech Enclave, Campus Block CAI",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Gautam",
+      "guardianPhone": "+91 912055 255",
+      "status": "Active"
+    },
+    {
+      "id": "s56",
+      "name": "Bhavana Menon",
+      "email": "bhavana.menon@university.edu",
+      "phone": "+91 987056 156",
+      "age": 20,
+      "gender": "Female",
+      "department": "CAI",
+      "courseId": "c_cai",
+      "enrolledDate": "2025-09-01",
+      "address": "156 University Tech Enclave, Campus Block CAI",
+      "avatarUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Bhavana",
+      "guardianPhone": "+91 912056 256",
+      "status": "Active"
+    },
+    {
+      "id": "s57",
+      "name": "Linus Torvalds",
+      "email": "linus.torvalds@university.edu",
+      "phone": "+91 987057 157",
+      "age": 23,
+      "gender": "Male",
+      "department": "CST",
+      "courseId": "c_cst",
+      "enrolledDate": "2025-09-01",
+      "address": "157 University Tech Enclave, Campus Block CST",
+      "avatarUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Linus",
+      "guardianPhone": "+91 912057 257",
+      "status": "Active"
+    },
+    {
+      "id": "s58",
+      "name": "Satya Nadella",
+      "email": "satya.nadella@university.edu",
+      "phone": "+91 987058 158",
+      "age": 22,
+      "gender": "Male",
+      "department": "CST",
+      "courseId": "c_cst",
+      "enrolledDate": "2025-09-01",
+      "address": "158 University Tech Enclave, Campus Block CST",
+      "avatarUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Satya",
+      "guardianPhone": "+91 912058 258",
+      "status": "Active"
+    },
+    {
+      "id": "s59",
+      "name": "Sundar Pichai",
+      "email": "sundar.pichai@university.edu",
+      "phone": "+91 987059 159",
+      "age": 23,
+      "gender": "Male",
+      "department": "CST",
+      "courseId": "c_cst",
+      "enrolledDate": "2025-09-01",
+      "address": "159 University Tech Enclave, Campus Block CST",
+      "avatarUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Sundar",
+      "guardianPhone": "+91 912059 259",
+      "status": "Active"
+    },
+    {
+      "id": "s60",
+      "name": "Rashmika Mandanna",
+      "email": "rashmika.mandanna@university.edu",
+      "phone": "+91 987060 160",
+      "age": 20,
+      "gender": "Female",
+      "department": "CST",
+      "courseId": "c_cst",
+      "enrolledDate": "2025-09-01",
+      "address": "160 University Tech Enclave, Campus Block CST",
+      "avatarUrl": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Rashmika",
+      "guardianPhone": "+91 912060 260",
+      "status": "Active"
+    },
+    {
+      "id": "s61",
+      "name": "Vivek Ramaswamy",
+      "email": "vivek.ramaswamy@university.edu",
+      "phone": "+91 987061 161",
+      "age": 22,
+      "gender": "Male",
+      "department": "CST",
+      "courseId": "c_cst",
+      "enrolledDate": "2025-09-01",
+      "address": "161 University Tech Enclave, Campus Block CST",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Vivek",
+      "guardianPhone": "+91 912061 261",
+      "status": "Active"
+    },
+    {
+      "id": "s62",
+      "name": "Kiran Bedi",
+      "email": "kiran.bedi@university.edu",
+      "phone": "+91 987062 162",
+      "age": 21,
+      "gender": "Female",
+      "department": "CST",
+      "courseId": "c_cst",
+      "enrolledDate": "2025-09-01",
+      "address": "162 University Tech Enclave, Campus Block CST",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Kiran",
+      "guardianPhone": "+91 912062 262",
+      "status": "Active"
+    },
+    {
+      "id": "s63",
+      "name": "Alok Nath",
+      "email": "alok.nath@university.edu",
+      "phone": "+91 987063 163",
+      "age": 22,
+      "gender": "Male",
+      "department": "CST",
+      "courseId": "c_cst",
+      "enrolledDate": "2025-09-01",
+      "address": "163 University Tech Enclave, Campus Block CST",
+      "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Alok",
+      "guardianPhone": "+91 912063 263",
+      "status": "Active"
+    },
+    {
+      "id": "s64",
+      "name": "Andrew Ng",
+      "email": "andrew.ng@university.edu",
+      "phone": "+91 987064 164",
+      "age": 23,
+      "gender": "Male",
+      "department": "CSM",
+      "courseId": "c_csm",
+      "enrolledDate": "2025-09-01",
+      "address": "164 University Tech Enclave, Campus Block CSM",
+      "avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Andrew",
+      "guardianPhone": "+91 912064 264",
+      "status": "Active"
+    },
+    {
+      "id": "s65",
+      "name": "Demis Hassabis",
+      "email": "demis.hassabis@university.edu",
+      "phone": "+91 987065 165",
+      "age": 23,
+      "gender": "Male",
+      "department": "CSM",
+      "courseId": "c_csm",
+      "enrolledDate": "2025-09-01",
+      "address": "165 University Tech Enclave, Campus Block CSM",
+      "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Demis",
+      "guardianPhone": "+91 912065 265",
+      "status": "Active"
+    },
+    {
+      "id": "s66",
+      "name": "Ilya Sutskever",
+      "email": "ilya.sutskever@university.edu",
+      "phone": "+91 987066 166",
+      "age": 22,
+      "gender": "Male",
+      "department": "CSM",
+      "courseId": "c_csm",
+      "enrolledDate": "2025-09-01",
+      "address": "166 University Tech Enclave, Campus Block CSM",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Ilya",
+      "guardianPhone": "+91 912066 266",
+      "status": "Active"
+    },
+    {
+      "id": "s67",
+      "name": "Sunita Williams",
+      "email": "sunita.williams@university.edu",
+      "phone": "+91 987067 167",
+      "age": 21,
+      "gender": "Female",
+      "department": "CSM",
+      "courseId": "c_csm",
+      "enrolledDate": "2025-09-01",
+      "address": "167 University Tech Enclave, Campus Block CSM",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Sunita",
+      "guardianPhone": "+91 912067 267",
+      "status": "Active"
+    },
+    {
+      "id": "s68",
+      "name": "Kalpana Chawla",
+      "email": "kalpana.chawla@university.edu",
+      "phone": "+91 987068 168",
+      "age": 22,
+      "gender": "Female",
+      "department": "CSM",
+      "courseId": "c_csm",
+      "enrolledDate": "2025-09-01",
+      "address": "168 University Tech Enclave, Campus Block CSM",
+      "avatarUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Kalpana",
+      "guardianPhone": "+91 912068 268",
+      "status": "Active"
+    },
+    {
+      "id": "s69",
+      "name": "APJ Abdul Kalam",
+      "email": "apj.abdul.kalam@university.edu",
+      "phone": "+91 987069 169",
+      "age": 23,
+      "gender": "Male",
+      "department": "CSM",
+      "courseId": "c_csm",
+      "enrolledDate": "2025-09-01",
+      "address": "169 University Tech Enclave, Campus Block CSM",
+      "avatarUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of APJ",
+      "guardianPhone": "+91 912069 269",
+      "status": "Active"
+    },
+    {
+      "id": "s70",
+      "name": "Homi Bhabha",
+      "email": "homi.bhabha@university.edu",
+      "phone": "+91 987070 170",
+      "age": 22,
+      "gender": "Male",
+      "department": "CSM",
+      "courseId": "c_csm",
+      "enrolledDate": "2025-09-01",
+      "address": "170 University Tech Enclave, Campus Block CSM",
+      "avatarUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80",
+      "guardianName": "Guardian of Homi",
+      "guardianPhone": "+91 912070 270",
+      "status": "Active"
+    }
+  ],
+  "coursesStore": [
+    {
+      "id": "c_cse",
+      "code": "CSE-101",
+      "name": "Computer Science & Core Software Engineering",
+      "description": "Data structures, algorithms, object-oriented design, software engineering practices.",
+      "credits": 4,
+      "instructor": "Dr. Grace Hopper",
+      "department": "CSE",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "c_csc",
+      "code": "CSC-201",
+      "name": "Cyber Security, Ethical Hacking & Cryptography",
+      "description": "Network security, penetration testing, public key infrastructure, and malware forensics.",
+      "credits": 4,
+      "instructor": "Prof. Kevin Mitnick",
+      "department": "CSC",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "c_csd",
+      "code": "CSD-301",
+      "name": "Data Science, Big Data & Machine Analytics",
+      "description": "Data pipelines, statistical inference, Hadoop/Spark, data visualization, and predictive modeling.",
+      "credits": 4,
+      "instructor": "Dr. Nate Silver",
+      "department": "CSD",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "c_cai",
+      "code": "CAI-401",
+      "name": "Artificial Intelligence, LLMs & Computer Vision",
+      "description": "Deep neural networks, generative AI models, reinforcement learning, and autonomous vision.",
+      "credits": 4,
+      "instructor": "Dr. Fei-Fei Li",
+      "department": "CAI",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "c_cst",
+      "code": "CST-102",
+      "name": "Cloud Computing, DevOps & Software Technology",
+      "description": "Kubernetes, microservices, CI/CD pipelines, cloud infrastructure, and enterprise architectures.",
+      "credits": 4,
+      "instructor": "Prof. Satya Nadella",
+      "department": "CST",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "c_csm",
+      "code": "CSM-202",
+      "name": "Machine Learning Systems & Pattern Recognition",
+      "description": "Supervised & unsupervised learning algorithms, ensemble methods, and automated ML pipelines.",
+      "credits": 4,
+      "instructor": "Dr. Andrew Ng",
+      "department": "CSM",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "c_ece",
+      "code": "ECE-301",
+      "name": "Electronics, Microprocessors & Signal Processing",
+      "description": "Embedded microcontrollers, VLSI circuit design, digital signal processing, and IoT hardware.",
+      "credits": 4,
+      "instructor": "Prof. Alan Turing",
+      "department": "ECE",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "c_eee",
+      "code": "EEE-201",
+      "name": "Electrical Power, Smart Grids & High Voltage",
+      "description": "Power electronics, renewable energy integration, AC/DC transmission, and transformer design.",
+      "credits": 4,
+      "instructor": "Prof. Nikola Tesla",
+      "department": "EEE",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "c_civil",
+      "code": "CIVIL-101",
+      "name": "Civil Engineering, Structural CAD & Geotechnics",
+      "description": "Structural mechanics, reinforced concrete design, surveying, and earthquake engineering.",
+      "credits": 4,
+      "instructor": "Dr. Arthur Casagrande",
+      "department": "CIVIL",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "c_mech",
+      "code": "MECH-102",
+      "name": "Mechanical Design, Thermodynamics & Industrial Robotics",
+      "description": "Fluid dynamics, heat transfer, CAD 3D modeling, manufacturing processes, and robotic arms.",
+      "credits": 4,
+      "instructor": "Prof. Richard Feynman",
+      "department": "MECHANICAL",
+      "semester": "Fall 2026"
+    }
+  ],
+  "attendanceStore": [
+    {
+      "id": "att_s1_0",
+      "studentId": "s1",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s1_1",
+      "studentId": "s1",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s1_2",
+      "studentId": "s1",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s1_3",
+      "studentId": "s1",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s1_4",
+      "studentId": "s1",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s2_0",
+      "studentId": "s2",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s2_1",
+      "studentId": "s2",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s2_2",
+      "studentId": "s2",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s2_3",
+      "studentId": "s2",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s2_4",
+      "studentId": "s2",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s3_0",
+      "studentId": "s3",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s3_1",
+      "studentId": "s3",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s3_2",
+      "studentId": "s3",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s3_3",
+      "studentId": "s3",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s3_4",
+      "studentId": "s3",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s4_0",
+      "studentId": "s4",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s4_1",
+      "studentId": "s4",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s4_2",
+      "studentId": "s4",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s4_3",
+      "studentId": "s4",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s4_4",
+      "studentId": "s4",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s5_0",
+      "studentId": "s5",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s5_1",
+      "studentId": "s5",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s5_2",
+      "studentId": "s5",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s5_3",
+      "studentId": "s5",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s5_4",
+      "studentId": "s5",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s6_0",
+      "studentId": "s6",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s6_1",
+      "studentId": "s6",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s6_2",
+      "studentId": "s6",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s6_3",
+      "studentId": "s6",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s6_4",
+      "studentId": "s6",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s7_0",
+      "studentId": "s7",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s7_1",
+      "studentId": "s7",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s7_2",
+      "studentId": "s7",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s7_3",
+      "studentId": "s7",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s7_4",
+      "studentId": "s7",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s8_0",
+      "studentId": "s8",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s8_1",
+      "studentId": "s8",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s8_2",
+      "studentId": "s8",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s8_3",
+      "studentId": "s8",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s8_4",
+      "studentId": "s8",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s9_0",
+      "studentId": "s9",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s9_1",
+      "studentId": "s9",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s9_2",
+      "studentId": "s9",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s9_3",
+      "studentId": "s9",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s9_4",
+      "studentId": "s9",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s10_0",
+      "studentId": "s10",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s10_1",
+      "studentId": "s10",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s10_2",
+      "studentId": "s10",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s10_3",
+      "studentId": "s10",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s10_4",
+      "studentId": "s10",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s11_0",
+      "studentId": "s11",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s11_1",
+      "studentId": "s11",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s11_2",
+      "studentId": "s11",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s11_3",
+      "studentId": "s11",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s11_4",
+      "studentId": "s11",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s12_0",
+      "studentId": "s12",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s12_1",
+      "studentId": "s12",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s12_2",
+      "studentId": "s12",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s12_3",
+      "studentId": "s12",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s12_4",
+      "studentId": "s12",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s13_0",
+      "studentId": "s13",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s13_1",
+      "studentId": "s13",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s13_2",
+      "studentId": "s13",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s13_3",
+      "studentId": "s13",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s13_4",
+      "studentId": "s13",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s14_0",
+      "studentId": "s14",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s14_1",
+      "studentId": "s14",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s14_2",
+      "studentId": "s14",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s14_3",
+      "studentId": "s14",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s14_4",
+      "studentId": "s14",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s15_0",
+      "studentId": "s15",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s15_1",
+      "studentId": "s15",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s15_2",
+      "studentId": "s15",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s15_3",
+      "studentId": "s15",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s15_4",
+      "studentId": "s15",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s16_0",
+      "studentId": "s16",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s16_1",
+      "studentId": "s16",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s16_2",
+      "studentId": "s16",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s16_3",
+      "studentId": "s16",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s16_4",
+      "studentId": "s16",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s17_0",
+      "studentId": "s17",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s17_1",
+      "studentId": "s17",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s17_2",
+      "studentId": "s17",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s17_3",
+      "studentId": "s17",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s17_4",
+      "studentId": "s17",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s18_0",
+      "studentId": "s18",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s18_1",
+      "studentId": "s18",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s18_2",
+      "studentId": "s18",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s18_3",
+      "studentId": "s18",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s18_4",
+      "studentId": "s18",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s19_0",
+      "studentId": "s19",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s19_1",
+      "studentId": "s19",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s19_2",
+      "studentId": "s19",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s19_3",
+      "studentId": "s19",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s19_4",
+      "studentId": "s19",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s20_0",
+      "studentId": "s20",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s20_1",
+      "studentId": "s20",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s20_2",
+      "studentId": "s20",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s20_3",
+      "studentId": "s20",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s20_4",
+      "studentId": "s20",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s21_0",
+      "studentId": "s21",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s21_1",
+      "studentId": "s21",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s21_2",
+      "studentId": "s21",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s21_3",
+      "studentId": "s21",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s21_4",
+      "studentId": "s21",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s22_0",
+      "studentId": "s22",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s22_1",
+      "studentId": "s22",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s22_2",
+      "studentId": "s22",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s22_3",
+      "studentId": "s22",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s22_4",
+      "studentId": "s22",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s23_0",
+      "studentId": "s23",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s23_1",
+      "studentId": "s23",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s23_2",
+      "studentId": "s23",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s23_3",
+      "studentId": "s23",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s23_4",
+      "studentId": "s23",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s24_0",
+      "studentId": "s24",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s24_1",
+      "studentId": "s24",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s24_2",
+      "studentId": "s24",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s24_3",
+      "studentId": "s24",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s24_4",
+      "studentId": "s24",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s25_0",
+      "studentId": "s25",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s25_1",
+      "studentId": "s25",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s25_2",
+      "studentId": "s25",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s25_3",
+      "studentId": "s25",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s25_4",
+      "studentId": "s25",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s26_0",
+      "studentId": "s26",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s26_1",
+      "studentId": "s26",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s26_2",
+      "studentId": "s26",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s26_3",
+      "studentId": "s26",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s26_4",
+      "studentId": "s26",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s27_0",
+      "studentId": "s27",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s27_1",
+      "studentId": "s27",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s27_2",
+      "studentId": "s27",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s27_3",
+      "studentId": "s27",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s27_4",
+      "studentId": "s27",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s28_0",
+      "studentId": "s28",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s28_1",
+      "studentId": "s28",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s28_2",
+      "studentId": "s28",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s28_3",
+      "studentId": "s28",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s28_4",
+      "studentId": "s28",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s29_0",
+      "studentId": "s29",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s29_1",
+      "studentId": "s29",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s29_2",
+      "studentId": "s29",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s29_3",
+      "studentId": "s29",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s29_4",
+      "studentId": "s29",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s30_0",
+      "studentId": "s30",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s30_1",
+      "studentId": "s30",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s30_2",
+      "studentId": "s30",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s30_3",
+      "studentId": "s30",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s30_4",
+      "studentId": "s30",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s31_0",
+      "studentId": "s31",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s31_1",
+      "studentId": "s31",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s31_2",
+      "studentId": "s31",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s31_3",
+      "studentId": "s31",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s31_4",
+      "studentId": "s31",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s32_0",
+      "studentId": "s32",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s32_1",
+      "studentId": "s32",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s32_2",
+      "studentId": "s32",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s32_3",
+      "studentId": "s32",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s32_4",
+      "studentId": "s32",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s33_0",
+      "studentId": "s33",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s33_1",
+      "studentId": "s33",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s33_2",
+      "studentId": "s33",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s33_3",
+      "studentId": "s33",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s33_4",
+      "studentId": "s33",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s34_0",
+      "studentId": "s34",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s34_1",
+      "studentId": "s34",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s34_2",
+      "studentId": "s34",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s34_3",
+      "studentId": "s34",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s34_4",
+      "studentId": "s34",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s35_0",
+      "studentId": "s35",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s35_1",
+      "studentId": "s35",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s35_2",
+      "studentId": "s35",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s35_3",
+      "studentId": "s35",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s35_4",
+      "studentId": "s35",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s36_0",
+      "studentId": "s36",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s36_1",
+      "studentId": "s36",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s36_2",
+      "studentId": "s36",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s36_3",
+      "studentId": "s36",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s36_4",
+      "studentId": "s36",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s37_0",
+      "studentId": "s37",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s37_1",
+      "studentId": "s37",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s37_2",
+      "studentId": "s37",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s37_3",
+      "studentId": "s37",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s37_4",
+      "studentId": "s37",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s38_0",
+      "studentId": "s38",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s38_1",
+      "studentId": "s38",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s38_2",
+      "studentId": "s38",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s38_3",
+      "studentId": "s38",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s38_4",
+      "studentId": "s38",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s39_0",
+      "studentId": "s39",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s39_1",
+      "studentId": "s39",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s39_2",
+      "studentId": "s39",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s39_3",
+      "studentId": "s39",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s39_4",
+      "studentId": "s39",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s40_0",
+      "studentId": "s40",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s40_1",
+      "studentId": "s40",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s40_2",
+      "studentId": "s40",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s40_3",
+      "studentId": "s40",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s40_4",
+      "studentId": "s40",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s41_0",
+      "studentId": "s41",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s41_1",
+      "studentId": "s41",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s41_2",
+      "studentId": "s41",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s41_3",
+      "studentId": "s41",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s41_4",
+      "studentId": "s41",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s42_0",
+      "studentId": "s42",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s42_1",
+      "studentId": "s42",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s42_2",
+      "studentId": "s42",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s42_3",
+      "studentId": "s42",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s42_4",
+      "studentId": "s42",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s43_0",
+      "studentId": "s43",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s43_1",
+      "studentId": "s43",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s43_2",
+      "studentId": "s43",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s43_3",
+      "studentId": "s43",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s43_4",
+      "studentId": "s43",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s44_0",
+      "studentId": "s44",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s44_1",
+      "studentId": "s44",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s44_2",
+      "studentId": "s44",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s44_3",
+      "studentId": "s44",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s44_4",
+      "studentId": "s44",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s45_0",
+      "studentId": "s45",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s45_1",
+      "studentId": "s45",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s45_2",
+      "studentId": "s45",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s45_3",
+      "studentId": "s45",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s45_4",
+      "studentId": "s45",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s46_0",
+      "studentId": "s46",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s46_1",
+      "studentId": "s46",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s46_2",
+      "studentId": "s46",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s46_3",
+      "studentId": "s46",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s46_4",
+      "studentId": "s46",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s47_0",
+      "studentId": "s47",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s47_1",
+      "studentId": "s47",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s47_2",
+      "studentId": "s47",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s47_3",
+      "studentId": "s47",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s47_4",
+      "studentId": "s47",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s48_0",
+      "studentId": "s48",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s48_1",
+      "studentId": "s48",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s48_2",
+      "studentId": "s48",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s48_3",
+      "studentId": "s48",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s48_4",
+      "studentId": "s48",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s49_0",
+      "studentId": "s49",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s49_1",
+      "studentId": "s49",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s49_2",
+      "studentId": "s49",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s49_3",
+      "studentId": "s49",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s49_4",
+      "studentId": "s49",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s50_0",
+      "studentId": "s50",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s50_1",
+      "studentId": "s50",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s50_2",
+      "studentId": "s50",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s50_3",
+      "studentId": "s50",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s50_4",
+      "studentId": "s50",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s51_0",
+      "studentId": "s51",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s51_1",
+      "studentId": "s51",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s51_2",
+      "studentId": "s51",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s51_3",
+      "studentId": "s51",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s51_4",
+      "studentId": "s51",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s52_0",
+      "studentId": "s52",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s52_1",
+      "studentId": "s52",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s52_2",
+      "studentId": "s52",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s52_3",
+      "studentId": "s52",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s52_4",
+      "studentId": "s52",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s53_0",
+      "studentId": "s53",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s53_1",
+      "studentId": "s53",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s53_2",
+      "studentId": "s53",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s53_3",
+      "studentId": "s53",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s53_4",
+      "studentId": "s53",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s54_0",
+      "studentId": "s54",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s54_1",
+      "studentId": "s54",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s54_2",
+      "studentId": "s54",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s54_3",
+      "studentId": "s54",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s54_4",
+      "studentId": "s54",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s55_0",
+      "studentId": "s55",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s55_1",
+      "studentId": "s55",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s55_2",
+      "studentId": "s55",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s55_3",
+      "studentId": "s55",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s55_4",
+      "studentId": "s55",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s56_0",
+      "studentId": "s56",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s56_1",
+      "studentId": "s56",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s56_2",
+      "studentId": "s56",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s56_3",
+      "studentId": "s56",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s56_4",
+      "studentId": "s56",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s57_0",
+      "studentId": "s57",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s57_1",
+      "studentId": "s57",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s57_2",
+      "studentId": "s57",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s57_3",
+      "studentId": "s57",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s57_4",
+      "studentId": "s57",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s58_0",
+      "studentId": "s58",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s58_1",
+      "studentId": "s58",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s58_2",
+      "studentId": "s58",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s58_3",
+      "studentId": "s58",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s58_4",
+      "studentId": "s58",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s59_0",
+      "studentId": "s59",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s59_1",
+      "studentId": "s59",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s59_2",
+      "studentId": "s59",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s59_3",
+      "studentId": "s59",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s59_4",
+      "studentId": "s59",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s60_0",
+      "studentId": "s60",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s60_1",
+      "studentId": "s60",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s60_2",
+      "studentId": "s60",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s60_3",
+      "studentId": "s60",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s60_4",
+      "studentId": "s60",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s61_0",
+      "studentId": "s61",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s61_1",
+      "studentId": "s61",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s61_2",
+      "studentId": "s61",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s61_3",
+      "studentId": "s61",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s61_4",
+      "studentId": "s61",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s62_0",
+      "studentId": "s62",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s62_1",
+      "studentId": "s62",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s62_2",
+      "studentId": "s62",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s62_3",
+      "studentId": "s62",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s62_4",
+      "studentId": "s62",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s63_0",
+      "studentId": "s63",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s63_1",
+      "studentId": "s63",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s63_2",
+      "studentId": "s63",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s63_3",
+      "studentId": "s63",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s63_4",
+      "studentId": "s63",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s64_0",
+      "studentId": "s64",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s64_1",
+      "studentId": "s64",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s64_2",
+      "studentId": "s64",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s64_3",
+      "studentId": "s64",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s64_4",
+      "studentId": "s64",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s65_0",
+      "studentId": "s65",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s65_1",
+      "studentId": "s65",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s65_2",
+      "studentId": "s65",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s65_3",
+      "studentId": "s65",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s65_4",
+      "studentId": "s65",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s66_0",
+      "studentId": "s66",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s66_1",
+      "studentId": "s66",
+      "date": "2026-07-20",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s66_2",
+      "studentId": "s66",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s66_3",
+      "studentId": "s66",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s66_4",
+      "studentId": "s66",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s67_0",
+      "studentId": "s67",
+      "date": "2026-07-21",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s67_1",
+      "studentId": "s67",
+      "date": "2026-07-20",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s67_2",
+      "studentId": "s67",
+      "date": "2026-07-19",
+      "status": "Late",
+      "notes": "Arrived 10 mins late"
+    },
+    {
+      "id": "att_s67_3",
+      "studentId": "s67",
+      "date": "2026-07-18",
+      "status": "Absent",
+      "notes": "Missed roll call session"
+    },
+    {
+      "id": "att_s67_4",
+      "studentId": "s67",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s68_0",
+      "studentId": "s68",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s68_1",
+      "studentId": "s68",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s68_2",
+      "studentId": "s68",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s68_3",
+      "studentId": "s68",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s68_4",
+      "studentId": "s68",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s69_0",
+      "studentId": "s69",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s69_1",
+      "studentId": "s69",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s69_2",
+      "studentId": "s69",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s69_3",
+      "studentId": "s69",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s69_4",
+      "studentId": "s69",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s70_0",
+      "studentId": "s70",
+      "date": "2026-07-21",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s70_1",
+      "studentId": "s70",
+      "date": "2026-07-20",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s70_2",
+      "studentId": "s70",
+      "date": "2026-07-19",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s70_3",
+      "studentId": "s70",
+      "date": "2026-07-18",
+      "status": "Present",
+      "notes": "Punctual"
+    },
+    {
+      "id": "att_s70_4",
+      "studentId": "s70",
+      "date": "2026-07-17",
+      "status": "Present",
+      "notes": "Punctual"
+    }
+  ],
+  "marksStore": [
+    {
+      "id": "m_s1_1",
+      "studentId": "s1",
+      "subjectName": "MECHANICAL Core Midterm Exam",
+      "marksObtained": 78,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s1_2",
+      "studentId": "s1",
+      "subjectName": "MECHANICAL Practical Lab Evaluation",
+      "marksObtained": 82,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s2_1",
+      "studentId": "s2",
+      "subjectName": "MECHANICAL Core Midterm Exam",
+      "marksObtained": 79,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s2_2",
+      "studentId": "s2",
+      "subjectName": "MECHANICAL Practical Lab Evaluation",
+      "marksObtained": 83,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s3_1",
+      "studentId": "s3",
+      "subjectName": "MECHANICAL Core Midterm Exam",
+      "marksObtained": 80,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s3_2",
+      "studentId": "s3",
+      "subjectName": "MECHANICAL Practical Lab Evaluation",
+      "marksObtained": 84,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s4_1",
+      "studentId": "s4",
+      "subjectName": "MECHANICAL Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s4_2",
+      "studentId": "s4",
+      "subjectName": "MECHANICAL Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s5_1",
+      "studentId": "s5",
+      "subjectName": "MECHANICAL Core Midterm Exam",
+      "marksObtained": 82,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s5_2",
+      "studentId": "s5",
+      "subjectName": "MECHANICAL Practical Lab Evaluation",
+      "marksObtained": 86,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s6_1",
+      "studentId": "s6",
+      "subjectName": "MECHANICAL Core Midterm Exam",
+      "marksObtained": 83,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s6_2",
+      "studentId": "s6",
+      "subjectName": "MECHANICAL Practical Lab Evaluation",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s7_1",
+      "studentId": "s7",
+      "subjectName": "MECHANICAL Core Midterm Exam",
+      "marksObtained": 84,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s7_2",
+      "studentId": "s7",
+      "subjectName": "MECHANICAL Practical Lab Evaluation",
+      "marksObtained": 88,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s8_1",
+      "studentId": "s8",
+      "subjectName": "EEE Core Midterm Exam",
+      "marksObtained": 85,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s8_2",
+      "studentId": "s8",
+      "subjectName": "EEE Practical Lab Evaluation",
+      "marksObtained": 89,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s9_1",
+      "studentId": "s9",
+      "subjectName": "EEE Core Midterm Exam",
+      "marksObtained": 86,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s9_2",
+      "studentId": "s9",
+      "subjectName": "EEE Practical Lab Evaluation",
+      "marksObtained": 90,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s10_1",
+      "studentId": "s10",
+      "subjectName": "EEE Core Midterm Exam",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s10_2",
+      "studentId": "s10",
+      "subjectName": "EEE Practical Lab Evaluation",
+      "marksObtained": 91,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s11_1",
+      "studentId": "s11",
+      "subjectName": "EEE Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s11_2",
+      "studentId": "s11",
+      "subjectName": "EEE Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s12_1",
+      "studentId": "s12",
+      "subjectName": "EEE Core Midterm Exam",
+      "marksObtained": 89,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s12_2",
+      "studentId": "s12",
+      "subjectName": "EEE Practical Lab Evaluation",
+      "marksObtained": 93,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s13_1",
+      "studentId": "s13",
+      "subjectName": "EEE Core Midterm Exam",
+      "marksObtained": 90,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s13_2",
+      "studentId": "s13",
+      "subjectName": "EEE Practical Lab Evaluation",
+      "marksObtained": 94,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s14_1",
+      "studentId": "s14",
+      "subjectName": "EEE Core Midterm Exam",
+      "marksObtained": 91,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s14_2",
+      "studentId": "s14",
+      "subjectName": "EEE Practical Lab Evaluation",
+      "marksObtained": 95,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s15_1",
+      "studentId": "s15",
+      "subjectName": "ECE Core Midterm Exam",
+      "marksObtained": 92,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s15_2",
+      "studentId": "s15",
+      "subjectName": "ECE Practical Lab Evaluation",
+      "marksObtained": 96,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s16_1",
+      "studentId": "s16",
+      "subjectName": "ECE Core Midterm Exam",
+      "marksObtained": 93,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s16_2",
+      "studentId": "s16",
+      "subjectName": "ECE Practical Lab Evaluation",
+      "marksObtained": 82,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s17_1",
+      "studentId": "s17",
+      "subjectName": "ECE Core Midterm Exam",
+      "marksObtained": 94,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s17_2",
+      "studentId": "s17",
+      "subjectName": "ECE Practical Lab Evaluation",
+      "marksObtained": 83,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s18_1",
+      "studentId": "s18",
+      "subjectName": "ECE Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s18_2",
+      "studentId": "s18",
+      "subjectName": "ECE Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s19_1",
+      "studentId": "s19",
+      "subjectName": "ECE Core Midterm Exam",
+      "marksObtained": 96,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s19_2",
+      "studentId": "s19",
+      "subjectName": "ECE Practical Lab Evaluation",
+      "marksObtained": 85,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s20_1",
+      "studentId": "s20",
+      "subjectName": "ECE Core Midterm Exam",
+      "marksObtained": 97,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s20_2",
+      "studentId": "s20",
+      "subjectName": "ECE Practical Lab Evaluation",
+      "marksObtained": 86,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s21_1",
+      "studentId": "s21",
+      "subjectName": "ECE Core Midterm Exam",
+      "marksObtained": 78,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s21_2",
+      "studentId": "s21",
+      "subjectName": "ECE Practical Lab Evaluation",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s22_1",
+      "studentId": "s22",
+      "subjectName": "CIVIL Core Midterm Exam",
+      "marksObtained": 79,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s22_2",
+      "studentId": "s22",
+      "subjectName": "CIVIL Practical Lab Evaluation",
+      "marksObtained": 88,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s23_1",
+      "studentId": "s23",
+      "subjectName": "CIVIL Core Midterm Exam",
+      "marksObtained": 80,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s23_2",
+      "studentId": "s23",
+      "subjectName": "CIVIL Practical Lab Evaluation",
+      "marksObtained": 89,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s24_1",
+      "studentId": "s24",
+      "subjectName": "CIVIL Core Midterm Exam",
+      "marksObtained": 81,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s24_2",
+      "studentId": "s24",
+      "subjectName": "CIVIL Practical Lab Evaluation",
+      "marksObtained": 90,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s25_1",
+      "studentId": "s25",
+      "subjectName": "CIVIL Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s25_2",
+      "studentId": "s25",
+      "subjectName": "CIVIL Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s26_1",
+      "studentId": "s26",
+      "subjectName": "CIVIL Core Midterm Exam",
+      "marksObtained": 83,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s26_2",
+      "studentId": "s26",
+      "subjectName": "CIVIL Practical Lab Evaluation",
+      "marksObtained": 92,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s27_1",
+      "studentId": "s27",
+      "subjectName": "CIVIL Core Midterm Exam",
+      "marksObtained": 84,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s27_2",
+      "studentId": "s27",
+      "subjectName": "CIVIL Practical Lab Evaluation",
+      "marksObtained": 93,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s28_1",
+      "studentId": "s28",
+      "subjectName": "CIVIL Core Midterm Exam",
+      "marksObtained": 85,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s28_2",
+      "studentId": "s28",
+      "subjectName": "CIVIL Practical Lab Evaluation",
+      "marksObtained": 94,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s29_1",
+      "studentId": "s29",
+      "subjectName": "CSE Core Midterm Exam",
+      "marksObtained": 86,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s29_2",
+      "studentId": "s29",
+      "subjectName": "CSE Practical Lab Evaluation",
+      "marksObtained": 95,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s30_1",
+      "studentId": "s30",
+      "subjectName": "CSE Core Midterm Exam",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s30_2",
+      "studentId": "s30",
+      "subjectName": "CSE Practical Lab Evaluation",
+      "marksObtained": 96,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s31_1",
+      "studentId": "s31",
+      "subjectName": "CSE Core Midterm Exam",
+      "marksObtained": 88,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s31_2",
+      "studentId": "s31",
+      "subjectName": "CSE Practical Lab Evaluation",
+      "marksObtained": 82,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s32_1",
+      "studentId": "s32",
+      "subjectName": "CSE Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s32_2",
+      "studentId": "s32",
+      "subjectName": "CSE Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s33_1",
+      "studentId": "s33",
+      "subjectName": "CSE Core Midterm Exam",
+      "marksObtained": 90,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s33_2",
+      "studentId": "s33",
+      "subjectName": "CSE Practical Lab Evaluation",
+      "marksObtained": 84,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s34_1",
+      "studentId": "s34",
+      "subjectName": "CSE Core Midterm Exam",
+      "marksObtained": 91,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s34_2",
+      "studentId": "s34",
+      "subjectName": "CSE Practical Lab Evaluation",
+      "marksObtained": 85,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s35_1",
+      "studentId": "s35",
+      "subjectName": "CSE Core Midterm Exam",
+      "marksObtained": 92,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s35_2",
+      "studentId": "s35",
+      "subjectName": "CSE Practical Lab Evaluation",
+      "marksObtained": 86,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s36_1",
+      "studentId": "s36",
+      "subjectName": "CSC Core Midterm Exam",
+      "marksObtained": 93,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s36_2",
+      "studentId": "s36",
+      "subjectName": "CSC Practical Lab Evaluation",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s37_1",
+      "studentId": "s37",
+      "subjectName": "CSC Core Midterm Exam",
+      "marksObtained": 94,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s37_2",
+      "studentId": "s37",
+      "subjectName": "CSC Practical Lab Evaluation",
+      "marksObtained": 88,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s38_1",
+      "studentId": "s38",
+      "subjectName": "CSC Core Midterm Exam",
+      "marksObtained": 95,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s38_2",
+      "studentId": "s38",
+      "subjectName": "CSC Practical Lab Evaluation",
+      "marksObtained": 89,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s39_1",
+      "studentId": "s39",
+      "subjectName": "CSC Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s39_2",
+      "studentId": "s39",
+      "subjectName": "CSC Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s40_1",
+      "studentId": "s40",
+      "subjectName": "CSC Core Midterm Exam",
+      "marksObtained": 97,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s40_2",
+      "studentId": "s40",
+      "subjectName": "CSC Practical Lab Evaluation",
+      "marksObtained": 91,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s41_1",
+      "studentId": "s41",
+      "subjectName": "CSC Core Midterm Exam",
+      "marksObtained": 78,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s41_2",
+      "studentId": "s41",
+      "subjectName": "CSC Practical Lab Evaluation",
+      "marksObtained": 92,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s42_1",
+      "studentId": "s42",
+      "subjectName": "CSC Core Midterm Exam",
+      "marksObtained": 79,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s42_2",
+      "studentId": "s42",
+      "subjectName": "CSC Practical Lab Evaluation",
+      "marksObtained": 93,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s43_1",
+      "studentId": "s43",
+      "subjectName": "CSD Core Midterm Exam",
+      "marksObtained": 80,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s43_2",
+      "studentId": "s43",
+      "subjectName": "CSD Practical Lab Evaluation",
+      "marksObtained": 94,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s44_1",
+      "studentId": "s44",
+      "subjectName": "CSD Core Midterm Exam",
+      "marksObtained": 81,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s44_2",
+      "studentId": "s44",
+      "subjectName": "CSD Practical Lab Evaluation",
+      "marksObtained": 95,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s45_1",
+      "studentId": "s45",
+      "subjectName": "CSD Core Midterm Exam",
+      "marksObtained": 82,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s45_2",
+      "studentId": "s45",
+      "subjectName": "CSD Practical Lab Evaluation",
+      "marksObtained": 96,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s46_1",
+      "studentId": "s46",
+      "subjectName": "CSD Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s46_2",
+      "studentId": "s46",
+      "subjectName": "CSD Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s47_1",
+      "studentId": "s47",
+      "subjectName": "CSD Core Midterm Exam",
+      "marksObtained": 84,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s47_2",
+      "studentId": "s47",
+      "subjectName": "CSD Practical Lab Evaluation",
+      "marksObtained": 83,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s48_1",
+      "studentId": "s48",
+      "subjectName": "CSD Core Midterm Exam",
+      "marksObtained": 85,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s48_2",
+      "studentId": "s48",
+      "subjectName": "CSD Practical Lab Evaluation",
+      "marksObtained": 84,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s49_1",
+      "studentId": "s49",
+      "subjectName": "CSD Core Midterm Exam",
+      "marksObtained": 86,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s49_2",
+      "studentId": "s49",
+      "subjectName": "CSD Practical Lab Evaluation",
+      "marksObtained": 85,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s50_1",
+      "studentId": "s50",
+      "subjectName": "CAI Core Midterm Exam",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s50_2",
+      "studentId": "s50",
+      "subjectName": "CAI Practical Lab Evaluation",
+      "marksObtained": 86,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s51_1",
+      "studentId": "s51",
+      "subjectName": "CAI Core Midterm Exam",
+      "marksObtained": 88,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s51_2",
+      "studentId": "s51",
+      "subjectName": "CAI Practical Lab Evaluation",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s52_1",
+      "studentId": "s52",
+      "subjectName": "CAI Core Midterm Exam",
+      "marksObtained": 89,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s52_2",
+      "studentId": "s52",
+      "subjectName": "CAI Practical Lab Evaluation",
+      "marksObtained": 88,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s53_1",
+      "studentId": "s53",
+      "subjectName": "CAI Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s53_2",
+      "studentId": "s53",
+      "subjectName": "CAI Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s54_1",
+      "studentId": "s54",
+      "subjectName": "CAI Core Midterm Exam",
+      "marksObtained": 91,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s54_2",
+      "studentId": "s54",
+      "subjectName": "CAI Practical Lab Evaluation",
+      "marksObtained": 90,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s55_1",
+      "studentId": "s55",
+      "subjectName": "CAI Core Midterm Exam",
+      "marksObtained": 92,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s55_2",
+      "studentId": "s55",
+      "subjectName": "CAI Practical Lab Evaluation",
+      "marksObtained": 91,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s56_1",
+      "studentId": "s56",
+      "subjectName": "CAI Core Midterm Exam",
+      "marksObtained": 93,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s56_2",
+      "studentId": "s56",
+      "subjectName": "CAI Practical Lab Evaluation",
+      "marksObtained": 92,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s57_1",
+      "studentId": "s57",
+      "subjectName": "CST Core Midterm Exam",
+      "marksObtained": 94,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s57_2",
+      "studentId": "s57",
+      "subjectName": "CST Practical Lab Evaluation",
+      "marksObtained": 93,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s58_1",
+      "studentId": "s58",
+      "subjectName": "CST Core Midterm Exam",
+      "marksObtained": 95,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s58_2",
+      "studentId": "s58",
+      "subjectName": "CST Practical Lab Evaluation",
+      "marksObtained": 94,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s59_1",
+      "studentId": "s59",
+      "subjectName": "CST Core Midterm Exam",
+      "marksObtained": 96,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s59_2",
+      "studentId": "s59",
+      "subjectName": "CST Practical Lab Evaluation",
+      "marksObtained": 95,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s60_1",
+      "studentId": "s60",
+      "subjectName": "CST Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s60_2",
+      "studentId": "s60",
+      "subjectName": "CST Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s61_1",
+      "studentId": "s61",
+      "subjectName": "CST Core Midterm Exam",
+      "marksObtained": 78,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s61_2",
+      "studentId": "s61",
+      "subjectName": "CST Practical Lab Evaluation",
+      "marksObtained": 82,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s62_1",
+      "studentId": "s62",
+      "subjectName": "CST Core Midterm Exam",
+      "marksObtained": 79,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s62_2",
+      "studentId": "s62",
+      "subjectName": "CST Practical Lab Evaluation",
+      "marksObtained": 83,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s63_1",
+      "studentId": "s63",
+      "subjectName": "CST Core Midterm Exam",
+      "marksObtained": 80,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s63_2",
+      "studentId": "s63",
+      "subjectName": "CST Practical Lab Evaluation",
+      "marksObtained": 84,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s64_1",
+      "studentId": "s64",
+      "subjectName": "CSM Core Midterm Exam",
+      "marksObtained": 81,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s64_2",
+      "studentId": "s64",
+      "subjectName": "CSM Practical Lab Evaluation",
+      "marksObtained": 85,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s65_1",
+      "studentId": "s65",
+      "subjectName": "CSM Core Midterm Exam",
+      "marksObtained": 82,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s65_2",
+      "studentId": "s65",
+      "subjectName": "CSM Practical Lab Evaluation",
+      "marksObtained": 86,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s66_1",
+      "studentId": "s66",
+      "subjectName": "CSM Core Midterm Exam",
+      "marksObtained": 83,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s66_2",
+      "studentId": "s66",
+      "subjectName": "CSM Practical Lab Evaluation",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s67_1",
+      "studentId": "s67",
+      "subjectName": "CSM Core Midterm Exam",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s67_2",
+      "studentId": "s67",
+      "subjectName": "CSM Practical Lab Evaluation",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s68_1",
+      "studentId": "s68",
+      "subjectName": "CSM Core Midterm Exam",
+      "marksObtained": 85,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s68_2",
+      "studentId": "s68",
+      "subjectName": "CSM Practical Lab Evaluation",
+      "marksObtained": 89,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s69_1",
+      "studentId": "s69",
+      "subjectName": "CSM Core Midterm Exam",
+      "marksObtained": 86,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s69_2",
+      "studentId": "s69",
+      "subjectName": "CSM Practical Lab Evaluation",
+      "marksObtained": 90,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s70_1",
+      "studentId": "s70",
+      "subjectName": "CSM Core Midterm Exam",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "examDate": "2026-06-15",
+      "semester": "Fall 2026"
+    },
+    {
+      "id": "m_s70_2",
+      "studentId": "s70",
+      "subjectName": "CSM Practical Lab Evaluation",
+      "marksObtained": 91,
+      "maxMarks": 100,
+      "examDate": "2026-06-20",
+      "semester": "Fall 2026"
+    }
+  ],
+  "documentsStore": [
+    {
+      "id": "d1",
+      "studentId": "s1",
+      "name": "High_School_Transcript_Alice.pdf",
+      "type": "PDF Document",
+      "size": "1.4 MB",
+      "uploadDate": "2025-09-01"
+    },
+    {
+      "id": "d2",
+      "studentId": "s1",
+      "name": "National_Identity_Card.jpg",
+      "type": "Image",
+      "size": "520 KB",
+      "uploadDate": "2025-09-02"
+    },
+    {
+      "id": "d3",
+      "studentId": "s4",
+      "name": "Enrollment_Verification_Daniel.pdf",
+      "type": "PDF Document",
+      "size": "890 KB",
+      "uploadDate": "2025-09-02"
+    }
+  ],
+  "feesStore": [
+    {
+      "id": "f_s1",
+      "studentId": "s1",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Paid",
+      "description": "MECHANICAL Fall Semester Tuition Fee",
+      "paidDate": "2026-07-22"
+    },
+    {
+      "id": "f_s2",
+      "studentId": "s2",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "MECHANICAL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s3",
+      "studentId": "s3",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "MECHANICAL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s4",
+      "studentId": "s4",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "MECHANICAL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s5",
+      "studentId": "s5",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "MECHANICAL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s6",
+      "studentId": "s6",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "MECHANICAL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s7",
+      "studentId": "s7",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "MECHANICAL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s8",
+      "studentId": "s8",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "EEE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s9",
+      "studentId": "s9",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "EEE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s10",
+      "studentId": "s10",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "EEE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s11",
+      "studentId": "s11",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "EEE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s12",
+      "studentId": "s12",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "EEE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s13",
+      "studentId": "s13",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "EEE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s14",
+      "studentId": "s14",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "EEE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s15",
+      "studentId": "s15",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "ECE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s16",
+      "studentId": "s16",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "ECE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s17",
+      "studentId": "s17",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "ECE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s18",
+      "studentId": "s18",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "ECE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s19",
+      "studentId": "s19",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "ECE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s20",
+      "studentId": "s20",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "ECE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s21",
+      "studentId": "s21",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "ECE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s22",
+      "studentId": "s22",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CIVIL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s23",
+      "studentId": "s23",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CIVIL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s24",
+      "studentId": "s24",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CIVIL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s25",
+      "studentId": "s25",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "CIVIL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s26",
+      "studentId": "s26",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CIVIL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s27",
+      "studentId": "s27",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CIVIL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s28",
+      "studentId": "s28",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CIVIL Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s29",
+      "studentId": "s29",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s30",
+      "studentId": "s30",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s31",
+      "studentId": "s31",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CSE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s32",
+      "studentId": "s32",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "CSE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s33",
+      "studentId": "s33",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s34",
+      "studentId": "s34",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CSE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s35",
+      "studentId": "s35",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSE Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s36",
+      "studentId": "s36",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSC Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s37",
+      "studentId": "s37",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CSC Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s38",
+      "studentId": "s38",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSC Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s39",
+      "studentId": "s39",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "CSC Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s40",
+      "studentId": "s40",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CSC Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s41",
+      "studentId": "s41",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSC Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s42",
+      "studentId": "s42",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSC Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s43",
+      "studentId": "s43",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CSD Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s44",
+      "studentId": "s44",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSD Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s45",
+      "studentId": "s45",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSD Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s46",
+      "studentId": "s46",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "CSD Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s47",
+      "studentId": "s47",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSD Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s48",
+      "studentId": "s48",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSD Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s49",
+      "studentId": "s49",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CSD Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s50",
+      "studentId": "s50",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CAI Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s51",
+      "studentId": "s51",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CAI Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s52",
+      "studentId": "s52",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CAI Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s53",
+      "studentId": "s53",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "CAI Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s54",
+      "studentId": "s54",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CAI Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s55",
+      "studentId": "s55",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CAI Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s56",
+      "studentId": "s56",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CAI Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s57",
+      "studentId": "s57",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CST Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s58",
+      "studentId": "s58",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CST Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s59",
+      "studentId": "s59",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CST Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s60",
+      "studentId": "s60",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "CST Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s61",
+      "studentId": "s61",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CST Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s62",
+      "studentId": "s62",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CST Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s63",
+      "studentId": "s63",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CST Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s64",
+      "studentId": "s64",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CSM Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s65",
+      "studentId": "s65",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSM Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s66",
+      "studentId": "s66",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSM Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s67",
+      "studentId": "s67",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Overdue",
+      "description": "CSM Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s68",
+      "studentId": "s68",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSM Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s69",
+      "studentId": "s69",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "paidDate": "2026-07-10",
+      "status": "Paid",
+      "description": "CSM Fall Semester Tuition Fee"
+    },
+    {
+      "id": "f_s70",
+      "studentId": "s70",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "status": "Pending",
+      "description": "CSM Fall Semester Tuition Fee"
+    },
+    {
+      "studentId": "s1",
+      "amount": 4500,
+      "dueDate": "2026-08-15",
+      "description": "Fall Semester Tuition Fee",
+      "status": "Pending",
+      "id": "f_1784696875272"
+    }
+  ],
+  "timetableStore": [
+    {
+      "id": "t1",
+      "courseId": "c_cse",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "10:30",
+      "room": "CSE Lab 101",
+      "subject": "Data Structures & Algorithms",
+      "instructor": "Dr. Grace Hopper"
+    },
+    {
+      "id": "t2",
+      "courseId": "c_csc",
+      "day": "Tuesday",
+      "startTime": "11:00",
+      "endTime": "12:30",
+      "room": "Cyber Security Lab",
+      "subject": "Network Security & Hacking",
+      "instructor": "Prof. Kevin Mitnick"
+    },
+    {
+      "id": "t3",
+      "courseId": "c_csd",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "10:30",
+      "room": "Data Center 3",
+      "subject": "Big Data & Hadoop Pipelines",
+      "instructor": "Dr. Nate Silver"
+    },
+    {
+      "id": "t4",
+      "courseId": "c_cai",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "room": "AI Innovation Hub",
+      "subject": "Deep Neural Networks & LLMs",
+      "instructor": "Dr. Fei-Fei Li"
+    },
+    {
+      "id": "t5",
+      "courseId": "c_ece",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "room": "Microelectronics Lab",
+      "subject": "Microprocessors & Embedded IoT",
+      "instructor": "Prof. Alan Turing"
+    },
+    {
+      "id": "t6",
+      "courseId": "c_mech",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "room": "Robotics Workshop",
+      "subject": "CAD 3D & Robotic Kinematics",
+      "instructor": "Prof. Richard Feynman"
+    }
+  ],
+  "announcementsStore": [
+    {
+      "id": "a1",
+      "title": "Fall 2026 Mid-Semester Exam Schedule for All 10 Departments",
+      "content": "Mid-semester exams for Mechanical, EEE, ECE, Civil, CSE, CSC, CSD, CAI, CST, and CSM commence August 10th.",
+      "date": "2026-07-21",
+      "author": "Dean of Academic Affairs",
+      "category": "Exam",
+      "pinned": true
+    },
+    {
+      "id": "a2",
+      "title": "Inter-Departmental Tech Expo & AI Robotics Challenge",
+      "content": "Registration open for CSE, ECE, EEE, Mechanical & AI students. Cash prizes & research sponsorships!",
+      "date": "2026-07-19",
+      "author": "Campus Innovation Cell",
+      "category": "Event",
+      "pinned": true
+    },
+    {
+      "id": "a3",
+      "title": "Mandatory Attendance Warning for At-Risk Students (<75%)",
+      "content": "Students with attendance below 75% in any subject must complete early intervention notes issued by department heads.",
+      "date": "2026-07-18",
+      "author": "Academic Registrar",
+      "category": "Urgent"
+    }
+  ],
+  "activitiesStore": [
+    {
+      "id": "act_wxs8q2s",
+      "description": "Issued Merit Appreciation Certificate (Academic Excellence) to Rajesh Kumar",
+      "timestamp": "2026-07-22T06:42:17.844Z",
+      "category": "student",
+      "user": "Admin"
+    },
+    {
+      "id": "act_lka9jwv",
+      "description": "Added fee invoice of $4500 for student",
+      "timestamp": "2026-07-22T05:07:55.272Z",
+      "category": "fee",
+      "user": "Admin"
+    },
+    {
+      "id": "act_c7ij9yq",
+      "description": "Fee status updated to Paid for record f_s1",
+      "timestamp": "2026-07-22T05:07:18.765Z",
+      "category": "fee",
+      "user": "Admin"
+    },
+    {
+      "id": "act_vzcadus",
+      "description": "Generated AI Quiz for course Cyber Security, Ethical Hacking & Cryptography",
+      "timestamp": "2026-07-22T04:40:52.775Z",
+      "category": "ai",
+      "user": "Admin"
+    },
+    {
+      "id": "act_kzeuoz0",
+      "description": "Generated AI Quiz for course Computer Science & Core Software Engineering",
+      "timestamp": "2026-07-22T04:40:24.323Z",
+      "category": "ai",
+      "user": "Admin"
+    },
+    {
+      "id": "act_cgnv080",
+      "description": "Generated AI Quiz for course Computer Science & Core Software Engineering",
+      "timestamp": "2026-07-22T04:40:04.892Z",
+      "category": "ai",
+      "user": "Admin"
+    },
+    {
+      "id": "act_mi09ntv",
+      "description": "Generated AI Early Intervention Note for Rajesh Kumar",
+      "timestamp": "2026-07-22T04:38:48.556Z",
+      "category": "ai",
+      "user": "Admin"
+    },
+    {
+      "id": "act_2maz8h9",
+      "description": "Consulted AI Advisor: \"Identify key strategies to imp...\"",
+      "timestamp": "2026-07-22T04:37:17.310Z",
+      "category": "ai",
+      "user": "Admin"
+    },
+    {
+      "id": "act_yaz5ld0",
+      "description": "Consulted AI Advisor: \"How can I improve attendance?...\"",
+      "timestamp": "2026-07-22T04:34:41.801Z",
+      "category": "ai",
+      "user": "Admin"
+    },
+    {
+      "id": "act_21rkmtr",
+      "description": "Consulted AI Advisor: \"How can I improve attendance?...\"",
+      "timestamp": "2026-07-22T04:34:02.797Z",
+      "category": "ai",
+      "user": "Admin"
+    },
+    {
+      "id": "act_rbfqx7f",
+      "description": "Recorded co-curricular activity (Co-Curricular): national robotics conference for Rajesh Kumar",
+      "timestamp": "2026-07-22T04:25:57.299Z",
+      "category": "student",
+      "user": "Admin"
+    },
+    {
+      "id": "act_k61ybkm",
+      "description": "Issued Merit Appreciation Certificate (Hackathon Excellence) to Alice Vance",
+      "timestamp": "2026-07-22T04:18:25.680Z",
+      "category": "student",
+      "user": "Admin"
+    },
+    {
+      "id": "act1",
+      "description": "Database populated with 70 students across 10 academic departments",
+      "timestamp": "2026-07-22T01:54:08.625Z",
+      "category": "student",
+      "user": "Admin"
+    },
+    {
+      "id": "act2",
+      "description": "Real-time attendance & marks synchronized via Express backend API",
+      "timestamp": "2026-07-22T02:54:08.626Z",
+      "category": "attendance",
+      "user": "System"
+    }
+  ],
+  "advisoriesStore": [
+    {
+      "id": "adv1",
+      "studentId": "s4",
+      "studentName": "Daniel Craig",
+      "authorName": "Prof. Alan Turing",
+      "authorRole": "ECE Department Coordinator",
+      "riskCategory": "Attendance Risk",
+      "urgency": "High",
+      "title": "Attendance Deficit Warning in ECE-301 (60%)",
+      "adviceText": "Your attendance in Electronics & Signal Processing is currently at 60%. Attendance below 75% disqualifies you from taking the final semester exam.",
+      "actionPlan": [
+        "Attend mandatory Friday remedial lab in Microelectronics Lab",
+        "Submit catch-up assignment on Digital Filters",
+        "Meet with Prof. Turing on Thursday"
+      ],
+      "createdAt": "2026-07-20",
+      "status": "Active"
+    },
+    {
+      "id": "adv2",
+      "studentId": "s18",
+      "studentName": "Swati Deshmukh",
+      "authorName": "Dr. Arthur Casagrande",
+      "authorRole": "Civil Dept Head",
+      "riskCategory": "Academic Score Risk",
+      "urgency": "Medium",
+      "title": "Structural Mechanics Score Remediation (58%)",
+      "adviceText": "Your midterm score in Concrete Design requires additional focus. Please attend peer tutoring sessions.",
+      "actionPlan": [
+        "Complete CAD practice sheet #3",
+        "Join Tuesday Civil study group"
+      ],
+      "createdAt": "2026-07-19",
+      "status": "Active"
+    }
+  ],
+  "certificatesStore": [
+    {
+      "id": "cert_1784702537837",
+      "studentId": "s1",
+      "studentName": "Rajesh Kumar",
+      "department": "MECHANICAL",
+      "certificateType": "Academic Excellence",
+      "issueDate": "2026-07-22",
+      "citation": "In recognition of exceptional dedication, rigorous academic discipline, and outstanding scholastic achievement in Computer Science & Engineering for the Fall 2026 academic period.",
+      "issuedBy": "Dr. Richard Nixon",
+      "signerTitle": "Chief Academic Officer & University Dean (Full Access)",
+      "certificateCode": "CERT-2026-MECHANICAL-458"
+    },
+    {
+      "id": "cert_1784693905319",
+      "studentId": "s29",
+      "studentName": "Alice Vance",
+      "department": "CSE",
+      "certificateType": "Hackathon Excellence",
+      "issueDate": "2026-07-22",
+      "citation": "In recognition of achieving 1st Place (Gold) in \"National AI & Fullstack Innovation Hackathon 2026\" organized by TechCorp University League. Developed an automated AI agent for university schedule optimization in under 24 hours.",
+      "issuedBy": "Dr. Richard Nixon",
+      "signerTitle": "Chief Academic Officer & University Dean (Full Access)",
+      "certificateCode": "CERT-2026-CSE-8534",
+      "eventId": "evt_1"
+    },
+    {
+      "id": "cert_1",
+      "studentId": "s29",
+      "studentName": "Alice Vance",
+      "department": "CSE",
+      "certificateType": "Academic Excellence",
+      "issueDate": "2026-07-21",
+      "citation": "In recognition of outstanding academic performance, achieving top percentile marks in Computer Science & Core Engineering for the Fall 2026 semester.",
+      "issuedBy": "Dr. Grace Hopper",
+      "signerTitle": "Head of Computer Science",
+      "certificateCode": "CERT-2026-CSE-001"
+    },
+    {
+      "id": "cert_2",
+      "studentId": "s1",
+      "studentName": "Rajesh Kumar",
+      "department": "MECHANICAL",
+      "certificateType": "Research & Innovation",
+      "issueDate": "2026-07-20",
+      "citation": "For exemplary innovation and project design in 3D CAD modeling and Industrial Robotics Systems.",
+      "issuedBy": "Prof. Richard Feynman",
+      "signerTitle": "Head of Mechanical Engineering",
+      "certificateCode": "CERT-2026-MECH-002"
+    }
+  ],
+  "eventsStore": [
+    {
+      "id": "evt_1784694357294",
+      "studentId": "s1",
+      "studentName": "Rajesh Kumar",
+      "department": "MECHANICAL",
+      "category": "Co-Curricular",
+      "eventName": "national robotics conference",
+      "organizer": "University Club / External League",
+      "eventDate": "2026-07-22",
+      "positionSecured": "2nd Place (Silver)",
+      "achievementDescription": "Achieved 2nd Place (Silver) in national robotics conference.",
+      "certificateIssued": false
+    },
+    {
+      "id": "evt_1",
+      "studentId": "s29",
+      "studentName": "Alice Vance",
+      "department": "CSE",
+      "category": "Technical Hackathon",
+      "eventName": "National AI & Fullstack Innovation Hackathon 2026",
+      "organizer": "TechCorp University League",
+      "eventDate": "2026-07-15",
+      "positionSecured": "1st Place (Gold)",
+      "achievementDescription": "Developed an automated AI agent for university schedule optimization in under 24 hours.",
+      "certificateIssued": true,
+      "certificateId": "cert_1784693905319"
+    },
+    {
+      "id": "evt_2",
+      "studentId": "s1",
+      "studentName": "Rajesh Kumar",
+      "department": "MECHANICAL",
+      "category": "Co-Curricular",
+      "eventName": "Inter-University Robotics & Autonomous Rover Challenge",
+      "organizer": "National Engineering Council",
+      "eventDate": "2026-07-10",
+      "positionSecured": "1st Place (Gold)",
+      "achievementDescription": "Designed an obstacle-avoiding robotic arm with custom gearboxes and micro-controller integration.",
+      "certificateIssued": true,
+      "certificateId": "cert_2"
+    },
+    {
+      "id": "evt_3",
+      "studentId": "s4",
+      "studentName": "Daniel Craig",
+      "department": "ECE",
+      "category": "Paper Presentation",
+      "eventName": "IEEE Embedded Systems & VLSI Symposium",
+      "organizer": "IEEE Student Chapter",
+      "eventDate": "2026-07-02",
+      "positionSecured": "2nd Place (Silver)",
+      "achievementDescription": "Presented research paper on ultra-low power signal processing for IoT sensors.",
+      "certificateIssued": false
+    },
+    {
+      "id": "evt_4",
+      "studentId": "s2",
+      "studentName": "Priya Sharma",
+      "department": "CSC",
+      "category": "Technical Hackathon",
+      "eventName": "Global Cyber CTF Warfare League",
+      "organizer": "CyberSec Global",
+      "eventDate": "2026-06-28",
+      "positionSecured": "1st Place (Gold)",
+      "achievementDescription": "Solved 14 cryptography and reverse engineering challenges to secure 1st rank globally.",
+      "certificateIssued": false
+    },
+    {
+      "id": "evt_5",
+      "studentId": "s10",
+      "studentName": "Meera Nair",
+      "department": "CAI",
+      "category": "Co-Curricular",
+      "eventName": "State AI Model Competition 2026",
+      "organizer": "AI Research Forum",
+      "eventDate": "2026-06-20",
+      "positionSecured": "3rd Place (Bronze)",
+      "achievementDescription": "Trained a real-time computer vision model for plant disease diagnosis.",
+      "certificateIssued": false
+    },
+    {
+      "id": "evt_6",
+      "studentId": "s1",
+      "studentName": "Rajesh Kumar",
+      "department": "MECHANICAL",
+      "category": "Sports",
+      "eventName": "Inter-College Athletics 100m Sprint",
+      "organizer": "University Sports Committee",
+      "eventDate": "2026-05-18",
+      "positionSecured": "1st Place (Gold)",
+      "achievementDescription": "Broke university record with a 10.42s finish in men's track athletics.",
+      "certificateIssued": false
+    }
+  ],
+  "lastSaved": "2026-07-22T06:42:17.845Z"
+}
